@@ -1,4 +1,4 @@
-version = "10.6.2+0"
+version = "10.7.1+0"
 name = "OpenSSH_jll"
 uuid = "9bd350c2-7e96-507f-8002-3f2e150b4e1b"
 
@@ -13,5 +13,6 @@ Artifacts = "56f22d72-fd6d-98f1-02f0-08ddc0907c33"
 Libdl = "< 0.0.1, 1"
 julia = "1.6"
 JLLWrappers = "1.7.0"
+Zlib_jll = "1.2.12"
 OpenSSL_jll = "3.0.16"
 Artifacts = "< 0.0.1, 1"

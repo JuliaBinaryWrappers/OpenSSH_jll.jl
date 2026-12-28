@@ -1,95 +1,95 @@
 [[OpenSSH]]
 arch = "aarch64"
-git-tree-sha1 = "bb5ecd14417103b0e238ae655aaa892ad3c053e9"
+git-tree-sha1 = "92d22b688049232de4e1cd4196758900f57b91e5"
 os = "macos"
 
     [[OpenSSH.download]]
-    sha256 = "ea3b877beadc7e6822b7eb391c96ac8e7023c04ecbe8caacc23bd69e3d8ece8c"
-    url = "https://github.com/JuliaBinaryWrappers/OpenSSH_jll.jl/releases/download/OpenSSH-v10.6.2+0/OpenSSH.v10.6.2.aarch64-apple-darwin.tar.gz"
+    sha256 = "4f356646b0aba230c357936fa2ff14e65ddfeb840632fca850f9fb4b50059495"
+    url = "https://github.com/JuliaBinaryWrappers/OpenSSH_jll.jl/releases/download/OpenSSH-v10.7.1+0/OpenSSH.v10.7.1.aarch64-apple-darwin.tar.gz"
 [[OpenSSH]]
 arch = "aarch64"
-git-tree-sha1 = "0ca6f00097347394d5a8c68bc2f8cca707c80296"
+git-tree-sha1 = "eb8f5ad75529ce76286ebe7947f15a8f31f7501b"
 libc = "glibc"
 os = "linux"
 
     [[OpenSSH.download]]
-    sha256 = "9a5b42d02b8ad02fccd273218548bceb947fa10af3b6c5a59859921fd7a628d8"
-    url = "https://github.com/JuliaBinaryWrappers/OpenSSH_jll.jl/releases/download/OpenSSH-v10.6.2+0/OpenSSH.v10.6.2.aarch64-linux-gnu.tar.gz"
+    sha256 = "bb5ee6106223ff166dbb646e9b9fd5a5f1aa98015f86d74c05c582e5da125ee3"
+    url = "https://github.com/JuliaBinaryWrappers/OpenSSH_jll.jl/releases/download/OpenSSH-v10.7.1+0/OpenSSH.v10.7.1.aarch64-linux-gnu.tar.gz"
 [[OpenSSH]]
 arch = "aarch64"
-git-tree-sha1 = "5408b576cff9234ffcccddd937e67cd907353cfb"
+git-tree-sha1 = "6b56cc8c682bd34e93b60109a1663c8d61393498"
 libc = "musl"
 os = "linux"
 
     [[OpenSSH.download]]
-    sha256 = "b06e56a49709f3b21e2d3eaaed2f7a5461b4236ae3e4e2ea32f400a309f28ac5"
-    url = "https://github.com/JuliaBinaryWrappers/OpenSSH_jll.jl/releases/download/OpenSSH-v10.6.2+0/OpenSSH.v10.6.2.aarch64-linux-musl.tar.gz"
+    sha256 = "06ae9da42fd4ebcb0b2633803d5841afdd80308ce8ff0ecebaf8636f91a45874"
+    url = "https://github.com/JuliaBinaryWrappers/OpenSSH_jll.jl/releases/download/OpenSSH-v10.7.1+0/OpenSSH.v10.7.1.aarch64-linux-musl.tar.gz"
 [[OpenSSH]]
 arch = "aarch64"
-git-tree-sha1 = "8bc94f06290e38b5cf3ce8bce76c31a89ff1123d"
+git-tree-sha1 = "2cba8462003fc9850ff42be14f642b9016ae6209"
 os = "freebsd"
 
     [[OpenSSH.download]]
-    sha256 = "e95690edca27e0e1a99dd4e2f3268deb8c73fb227131fd5d47f2f8c6f8a79ce5"
-    url = "https://github.com/JuliaBinaryWrappers/OpenSSH_jll.jl/releases/download/OpenSSH-v10.6.2+0/OpenSSH.v10.6.2.aarch64-unknown-freebsd.tar.gz"
+    sha256 = "7700cb6142afd1a1eb1c06a66862ae599e3d8025665b86ea03015f62dc6d60ce"
+    url = "https://github.com/JuliaBinaryWrappers/OpenSSH_jll.jl/releases/download/OpenSSH-v10.7.1+0/OpenSSH.v10.7.1.aarch64-unknown-freebsd.tar.gz"
 [[OpenSSH]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "60b22f9d627f9039a44e62b18c213768a28aca0d"
+git-tree-sha1 = "63f112b2557ad8abe85f973e3b2d6c2ab9b8be6a"
 libc = "glibc"
 os = "linux"
 
     [[OpenSSH.download]]
-    sha256 = "56de389d574afbbcc1fc9d95f738a30be0b296caaa7eb7cb5774c467c45927fd"
-    url = "https://github.com/JuliaBinaryWrappers/OpenSSH_jll.jl/releases/download/OpenSSH-v10.6.2+0/OpenSSH.v10.6.2.armv6l-linux-gnueabihf.tar.gz"
+    sha256 = "a973050c7d4863e15473ab9e463a80be7265528ec53f2ac255c1fc8e2a8b14d3"
+    url = "https://github.com/JuliaBinaryWrappers/OpenSSH_jll.jl/releases/download/OpenSSH-v10.7.1+0/OpenSSH.v10.7.1.armv6l-linux-gnueabihf.tar.gz"
 [[OpenSSH]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "92d91a345cf1ba013f32e833154ce0fa5e9e36e5"
+git-tree-sha1 = "a12608701f9e6eeba2fb2470b01e9461398b45f5"
 libc = "musl"
 os = "linux"
 
     [[OpenSSH.download]]
-    sha256 = "ac77192d3e6939cfdea579d1589aca1ff3b0496156b3c9eab1fb67efc557748f"
-    url = "https://github.com/JuliaBinaryWrappers/OpenSSH_jll.jl/releases/download/OpenSSH-v10.6.2+0/OpenSSH.v10.6.2.armv6l-linux-musleabihf.tar.gz"
+    sha256 = "3b5482794fe84d89e8c43bb55766a0501ac4c26ac46bda9b9c05c86290436ff4"
+    url = "https://github.com/JuliaBinaryWrappers/OpenSSH_jll.jl/releases/download/OpenSSH-v10.7.1+0/OpenSSH.v10.7.1.armv6l-linux-musleabihf.tar.gz"
 [[OpenSSH]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "f0102c7de661be8af674f4c9a1fc186ec5d35ac0"
+git-tree-sha1 = "3fb67d1e05e559431bbe0e7cf73a1b97761aa0d2"
 libc = "glibc"
 os = "linux"
 
     [[OpenSSH.download]]
-    sha256 = "8f201fc78ddd4613419929eb42a6bee7e4d27e4fe220deaa51ea0079b620b403"
-    url = "https://github.com/JuliaBinaryWrappers/OpenSSH_jll.jl/releases/download/OpenSSH-v10.6.2+0/OpenSSH.v10.6.2.armv7l-linux-gnueabihf.tar.gz"
+    sha256 = "11cc64c43fd6af9b846638558258d0b5586781b2202b07ba9f3f4c153e705287"
+    url = "https://github.com/JuliaBinaryWrappers/OpenSSH_jll.jl/releases/download/OpenSSH-v10.7.1+0/OpenSSH.v10.7.1.armv7l-linux-gnueabihf.tar.gz"
 [[OpenSSH]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "1807e584cdefd2390863ccfe3ffdf5e6d952204b"
+git-tree-sha1 = "46afef9dee5217f957897d326173c7765ec6a951"
 libc = "musl"
 os = "linux"
 
     [[OpenSSH.download]]
-    sha256 = "92a187e5999ab3f73558fc6b80e6c5c64f3a315aa83cdf217b42c1e474d03b94"
-    url = "https://github.com/JuliaBinaryWrappers/OpenSSH_jll.jl/releases/download/OpenSSH-v10.6.2+0/OpenSSH.v10.6.2.armv7l-linux-musleabihf.tar.gz"
+    sha256 = "16db8d14685c99eae28fa2b0868044bc2e74eb17e2c866ea389850474394e8c2"
+    url = "https://github.com/JuliaBinaryWrappers/OpenSSH_jll.jl/releases/download/OpenSSH-v10.7.1+0/OpenSSH.v10.7.1.armv7l-linux-musleabihf.tar.gz"
 [[OpenSSH]]
 arch = "i686"
-git-tree-sha1 = "f9354cc542c7102397e13b05513a905ea7fa020d"
+git-tree-sha1 = "b05532f2fb7344ffd04cc58b23b6a3a0150505dc"
 libc = "glibc"
 os = "linux"
 
     [[OpenSSH.download]]
-    sha256 = "bcd073d860ef6434e6f4d5e8533044e645686064f1a00d004c055e9d5237e027"
-    url = "https://github.com/JuliaBinaryWrappers/OpenSSH_jll.jl/releases/download/OpenSSH-v10.6.2+0/OpenSSH.v10.6.2.i686-linux-gnu.tar.gz"
+    sha256 = "1fa731fbe9da96b33169beb36e6432b4e7780e41dc3594fbce16df934d83b72a"
+    url = "https://github.com/JuliaBinaryWrappers/OpenSSH_jll.jl/releases/download/OpenSSH-v10.7.1+0/OpenSSH.v10.7.1.i686-linux-gnu.tar.gz"
 [[OpenSSH]]
 arch = "i686"
-git-tree-sha1 = "4d35ef3c52b1848c39353541c155d58103ee55f4"
+git-tree-sha1 = "e551185c7a6558c83ac7dfdd88115925be8b0cca"
 libc = "musl"
 os = "linux"
 
     [[OpenSSH.download]]
-    sha256 = "b8f5c53b14df075970f64a17fb4f1f87ed4ec5637d30129811b5b6d15c9a6b66"
-    url = "https://github.com/JuliaBinaryWrappers/OpenSSH_jll.jl/releases/download/OpenSSH-v10.6.2+0/OpenSSH.v10.6.2.i686-linux-musl.tar.gz"
+    sha256 = "30ead3ef4f0733f6ec3447afb8cd7bef765befb8faa33a121fac4df0fd3819e5"
+    url = "https://github.com/JuliaBinaryWrappers/OpenSSH_jll.jl/releases/download/OpenSSH-v10.7.1+0/OpenSSH.v10.7.1.i686-linux-musl.tar.gz"
 [[OpenSSH]]
 arch = "i686"
 git-tree-sha1 = "9bfff43461bd7eac67ca480fcfc8221bb90f7c92"
@@ -97,59 +97,59 @@ os = "windows"
 
     [[OpenSSH.download]]
     sha256 = "63058e76be090b46963b168266c6e95ac8f7ab5c9766f027485662a55525da35"
-    url = "https://github.com/JuliaBinaryWrappers/OpenSSH_jll.jl/releases/download/OpenSSH-v10.6.2+0/OpenSSH.v10.6.2.i686-w64-mingw32.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/OpenSSH_jll.jl/releases/download/OpenSSH-v10.7.1+0/OpenSSH.v10.7.1.i686-w64-mingw32.tar.gz"
 [[OpenSSH]]
 arch = "powerpc64le"
-git-tree-sha1 = "396f8c86bed20b78aa8e75d8a1daad776a3910fc"
+git-tree-sha1 = "41dab669a768d655f7c60baba83429d4e269193c"
 libc = "glibc"
 os = "linux"
 
     [[OpenSSH.download]]
-    sha256 = "cf18603d574431f74a528cbda46ed45979f68a3f531923961f21451e4325dc68"
-    url = "https://github.com/JuliaBinaryWrappers/OpenSSH_jll.jl/releases/download/OpenSSH-v10.6.2+0/OpenSSH.v10.6.2.powerpc64le-linux-gnu.tar.gz"
+    sha256 = "a8f1a5d80876a4a749a21d6a14a206459a1dc6144a43ffb68f5d318364da23e5"
+    url = "https://github.com/JuliaBinaryWrappers/OpenSSH_jll.jl/releases/download/OpenSSH-v10.7.1+0/OpenSSH.v10.7.1.powerpc64le-linux-gnu.tar.gz"
 [[OpenSSH]]
 arch = "riscv64"
-git-tree-sha1 = "1f7c17e364c40e5870a70e2ab7bf47e384f5b8b4"
+git-tree-sha1 = "86f970676441b5dc117931e18c56b990ef2da6d4"
 libc = "glibc"
 os = "linux"
 
     [[OpenSSH.download]]
-    sha256 = "f187c61379746683d09166345c81b395f2c53bdb9eac04856e1cdd20f2074481"
-    url = "https://github.com/JuliaBinaryWrappers/OpenSSH_jll.jl/releases/download/OpenSSH-v10.6.2+0/OpenSSH.v10.6.2.riscv64-linux-gnu.tar.gz"
+    sha256 = "27617527d08780354dc4d38df4dc6e60bab857b5d525ec458848a2bab9289f60"
+    url = "https://github.com/JuliaBinaryWrappers/OpenSSH_jll.jl/releases/download/OpenSSH-v10.7.1+0/OpenSSH.v10.7.1.riscv64-linux-gnu.tar.gz"
 [[OpenSSH]]
 arch = "x86_64"
-git-tree-sha1 = "5d35ef4faedcc94a0c555d30e20ffabb711d0875"
+git-tree-sha1 = "da828c3d4859e75f079dbb749cc8414ce80b5595"
 os = "macos"
 
     [[OpenSSH.download]]
-    sha256 = "7739b465cd964ca7b0d3648be987b92d8f94fd0b84e04d23114fc8352f30e493"
-    url = "https://github.com/JuliaBinaryWrappers/OpenSSH_jll.jl/releases/download/OpenSSH-v10.6.2+0/OpenSSH.v10.6.2.x86_64-apple-darwin.tar.gz"
+    sha256 = "19f48ef71be7bf31b5a8befccadeac6414de0aab2ef0f86cf15f5a7e339b60e6"
+    url = "https://github.com/JuliaBinaryWrappers/OpenSSH_jll.jl/releases/download/OpenSSH-v10.7.1+0/OpenSSH.v10.7.1.x86_64-apple-darwin.tar.gz"
 [[OpenSSH]]
 arch = "x86_64"
-git-tree-sha1 = "185381e722f90806807a79c1cc91e66dc14aa802"
+git-tree-sha1 = "81db8514b4ef90e01000b92693772fd3b8548071"
 libc = "glibc"
 os = "linux"
 
     [[OpenSSH.download]]
-    sha256 = "7f0de39466b8b28a374e3faa715a907439c967e9d86966f7fdee3912f7184ea5"
-    url = "https://github.com/JuliaBinaryWrappers/OpenSSH_jll.jl/releases/download/OpenSSH-v10.6.2+0/OpenSSH.v10.6.2.x86_64-linux-gnu.tar.gz"
+    sha256 = "ee8d043375e190c7892b3f00de261dee5a102d8438c2cb7bb3430ca83a39050f"
+    url = "https://github.com/JuliaBinaryWrappers/OpenSSH_jll.jl/releases/download/OpenSSH-v10.7.1+0/OpenSSH.v10.7.1.x86_64-linux-gnu.tar.gz"
 [[OpenSSH]]
 arch = "x86_64"
-git-tree-sha1 = "4f27f34b0a93b08f7ac8509347c5adc1bf3f5297"
+git-tree-sha1 = "20e7a54302c900f58372dc0f27053910ca60512f"
 libc = "musl"
 os = "linux"
 
     [[OpenSSH.download]]
-    sha256 = "51e83e473ae76ed2d7ead8a7c3dd87a83b2fc8466d93e55abd710074a7aff17b"
-    url = "https://github.com/JuliaBinaryWrappers/OpenSSH_jll.jl/releases/download/OpenSSH-v10.6.2+0/OpenSSH.v10.6.2.x86_64-linux-musl.tar.gz"
+    sha256 = "047ba2819583e39a7ea33643092a28562c51d483e474d7bff1d4fb08bf5d74cd"
+    url = "https://github.com/JuliaBinaryWrappers/OpenSSH_jll.jl/releases/download/OpenSSH-v10.7.1+0/OpenSSH.v10.7.1.x86_64-linux-musl.tar.gz"
 [[OpenSSH]]
 arch = "x86_64"
-git-tree-sha1 = "7563f3f35a6ce230e4461b7134c5a210f54183f8"
+git-tree-sha1 = "4f897e1086b6630655107f77807151023b70adee"
 os = "freebsd"
 
     [[OpenSSH.download]]
-    sha256 = "2f507d22e7dc31dc250ae47cb0631fb08e28d27e34dc8e9c2273d23230101bc5"
-    url = "https://github.com/JuliaBinaryWrappers/OpenSSH_jll.jl/releases/download/OpenSSH-v10.6.2+0/OpenSSH.v10.6.2.x86_64-unknown-freebsd.tar.gz"
+    sha256 = "d4c0f113574649a9c9915d24eceb7069e229f1cae954325b7f30ae4f227ed305"
+    url = "https://github.com/JuliaBinaryWrappers/OpenSSH_jll.jl/releases/download/OpenSSH-v10.7.1+0/OpenSSH.v10.7.1.x86_64-unknown-freebsd.tar.gz"
 [[OpenSSH]]
 arch = "x86_64"
 git-tree-sha1 = "fc65ade0b3de3380498381fa7685405458bd2057"
@@ -157,4 +157,4 @@ os = "windows"
 
     [[OpenSSH.download]]
     sha256 = "812c6ca8f869c735631d972976a5e0c4365f1118f21561bda045bbb00af065cd"
-    url = "https://github.com/JuliaBinaryWrappers/OpenSSH_jll.jl/releases/download/OpenSSH-v10.6.2+0/OpenSSH.v10.6.2.x86_64-w64-mingw32.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/OpenSSH_jll.jl/releases/download/OpenSSH-v10.7.1+0/OpenSSH.v10.7.1.x86_64-w64-mingw32.tar.gz"
